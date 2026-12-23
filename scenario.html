@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-font="fallback"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pipeline incident | Revenue Signals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;family=Material+Symbols+Sharp:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;icon_names=analytics,flag,insights,monitoring,rule,verified&amp;display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0d1523;--panel:#172436;--line:#344560;--text:#f2f6ff;--muted:#c0cfe4;--green:#73e8c1;--amber:#ffca91;--icon:'Material Symbols Rounded';--fill:0;--wght:400;--grad:0;--opsz:24}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+main{max-width:1120px;padding:1.75rem clamp(16px,5vw,56px) 2.5rem;margin:auto}
+nav{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:1.4rem}
+.hero{padding:clamp(1rem,4vw,2.25rem);background:linear-gradient(125deg,#18352f,#1b2840 65%);border:1px solid var(--line);border-radius:1.25rem}
+h1,h2,h3{line-height:1.15}h1{font-size:clamp(2rem,7vw,4.55rem);letter-spacing:-.055em;margin:.24em 0;max-width:17ch}
+h2{font-size:clamp(1.38rem,4vw,1.9rem);margin:.05em 0 .45em}
+h3{margin:.15em 0 .4em}
+p{margin:.55em 0;max-width:74ch}small,.muted{color:var(--muted)}
+.tag{color:var(--green);font-weight:750;font-size:.74rem;letter-spacing:.13em;text-transform:uppercase}
+a{color:var(--green)}:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+section{margin-top:1.15rem}.panel,.card{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:clamp(.8rem,3vw,1.25rem)}
+.grid,.controls,.axes{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.controls,.axes{margin:.75rem 0}.controls{align-items:end}
+.controls label,.axes label{display:block;color:var(--muted)}select,button,input{font:inherit}
+select{background:var(--bg);color:var(--text);padding:.5rem;border:1px solid var(--line);border-radius:.5rem;width:100%;margin-top:.2rem}
+.card strong{display:block;font-size:clamp(1.35rem,5vw,2rem);line-height:1.35;font-variant-numeric:tabular-nums}
+.chart{margin-top:1rem}.chart-row{display:grid;grid-template-columns:6.25rem 1fr 3.25rem;gap:.55rem;align-items:center;margin:.45rem 0;font-size:.9rem}
+.track{height:.8rem;background:#283b4f;border-radius:.3rem;display:flex;overflow:hidden}.track span{height:100%;display:block}
+.raw{background:var(--green)}.recovery{background:var(--amber)}
+.legend{display:flex;flex-wrap:wrap;gap:1rem;font-size:.83rem;color:var(--muted)}.chip{display:inline-block;width:.8rem;height:.8rem;margin-right:.35rem;border-radius:.18rem}
+.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:.45rem .35rem;border-bottom:1px solid var(--line)}summary{cursor:pointer;color:var(--green)}details{margin-top:.85rem}
+.decision{border-left:4px solid var(--amber)}.audit{padding-left:1.35rem}.audit li{padding:.32rem 0}
+.sample{display:inline-flex;align-items:center;gap:.35rem;background:#0d1523;border-radius:.5rem;padding:.45rem .65rem;margin:.25rem .4rem .25rem 0}
+.symbol{display:inline-flex;width:1em;height:1em;align-items:center;justify-content:center;line-height:1;font-size:1.45rem;color:var(--green);vertical-align:-.17em;flex:none}
+.symbol .glyph{display:none}.symbol .fallback{display:block}
+[data-font=loaded] .symbol .glyph{display:block;font-family:var(--icon);font-size:inherit;font-weight:normal;font-style:normal;text-transform:none;white-space:nowrap;letter-spacing:normal;font-feature-settings:"liga";font-variation-settings:"FILL" var(--fill),"wght" var(--wght),"GRAD" var(--grad),"opsz" var(--opsz)}
+[data-font=loaded] .symbol .fallback{display:none}
+input[type=range]{width:100%;accent-color:var(--green)}output{color:var(--text);font-variant-numeric:tabular-nums}button{border:1px solid var(--line);border-radius:.5rem;padding:.45rem .7rem;background:var(--bg);color:var(--text);cursor:pointer}
+@media(max-width:440px){td,th{font-size:.77rem}.chart-row{grid-template-columns:5.2rem 1fr 2.6rem;gap:.35rem}}
+</style></head>
+<body><main>
+<nav aria-label="Portfolio navigation"><a href="index.html">← Retail analytics dashboard</a><a href="market-pulse.html">Irish retail benchmark</a><a href="#investigate">Run the investigation</a></nav>
+<header class="hero"><div class="tag">Hara Bhuvan Choula · December 2026 simulation</div><h1>Did our partner pipeline really fall?</h1>
+<p>A B2B software team sees a 59% drop in partner demo requests in its CRM. Before cutting partner spend, work the incident: isolate the affected channel, reconcile records, and decide what to tell the revenue team.</p><small>Synthetic case study. Not WatchGuard, employer, or market data. Dates represent four completed weeks.</small></header>
+<section class="panel" id="investigate" aria-labelledby="invest-title"><h2 id="invest-title"><span class="symbol" aria-hidden="true"><span class="glyph">monitoring</span><span class="fallback">▥</span></span> Investigate the discrepancy</h2>
+<p class="muted">Pick a channel, select a comparison week, then switch from observed CRM totals to reconciled totals.</p>
+<div class="controls"><label>Channel<select id="channel"><option>Partner referrals</option><option>Paid search</option><option>Organic search</option><option>All channels</option></select></label>
+<label>Week starting<select id="week"><option value="0">23 Nov 2026</option><option value="1">30 Nov 2026</option><option value="2" selected>7 Dec 2026</option><option value="3">14 Dec 2026</option></select></label>
+<label>Data view<select id="mode"><option value="raw">Observed CRM</option><option value="clean">Reconciled</option></select></label></div>
+<div class="grid" aria-live="polite"><div class="card"><small>Valid demo requests</small><strong id="count">—</strong><small id="selection"></small></div><div class="card"><small>Week-over-week change</small><strong id="delta">—</strong><small id="comparison"></small></div><div class="card"><small>Verified missing in CRM</small><strong id="recovered">—</strong><small id="eligibility"></small></div></div>
+<div class="chart"><h3>Weekly demo requests</h3><div class="legend"><span><i class="chip raw"></i>Observed in CRM</span><span><i class="chip recovery"></i>Verified additions in reconciled view</span></div><div id="trend"></div></div>
+<details><summary>View exact weekly values</summary><div class="table-wrap"><table><thead><tr><th scope="col">Week of</th><th scope="col">CRM</th><th scope="col">Additions in view</th><th scope="col">Total</th></tr></thead><tbody id="rows"></tbody></table></div></details>
+<noscript><p>JavaScript enables the interactive filters. The incident findings are documented below.</p></noscript></section>
+<section class="panel decision"><h2><span class="symbol" aria-hidden="true"><span class="glyph">flag</span><span class="fallback">⚑</span></span> Decision: hold partner spend</h2>
+<p>The partner channel dropped from <b>108 to 44</b> observed requests. Reconciliation restored <b>56</b> valid unique requests, bringing the incident week to <b>100</b>. The week-over-week drop narrows from <b>59.3%</b> to <b>7.4%</b>. Keep baseline spend while Sales Ops checks the remaining gap and follows up on recovered requests.</p>
+<p>The incident does not establish a conversion or revenue loss. Before closing it, compare opportunity creation for this cohort and monitor CRM delivery for the next two refreshes.</p></section>
+<section class="panel"><h2><span class="symbol" aria-hidden="true"><span class="glyph">rule</span><span class="fallback">✓</span></span> Reconciliation audit</h2><ol class="audit">
+<li><b>Define the measure:</b> count unique submitted demo requests by UTC event week and original source. CRM intake date is not the reporting date.</li>
+<li><b>Isolate the problem:</b> compare channels over the same weeks. Paid and organic volumes stayed near their prior-week totals; the large break was in partner referrals.</li>
+<li><b>Trace the missing records:</b> join 121 partner form events to CRM on normalized submission ID. Remove 15 duplicate resends and quarantine six records with missing or invalid IDs. Of the 100 remaining, 44 already appear in CRM and 56 are verified additions.</li>
+<li><b>Route and verify:</b> send the 56 IDs to Sales Ops through an approved queue; ask IT to examine the stalled connector and replay safely. Re-run the join after replay. Do not count quarantined records until resolved.</li></ol><small>Illustrative audit, not a production log. Only simulated weekly counts are embedded.</small><p><a href="https://github.com/harabhuvan001/revenue-signals/blob/main/scenario-reconciliation.sql">Inspect the runnable SQLite reconciliation</a>. It generates synthetic IDs to reproduce the 121 → 100 audit; no customer records are used.</p></section>
+<section class="panel"><h2><span class="symbol" aria-hidden="true"><span class="glyph">verified</span><span class="fallback">✓</span></span> Related work</h2>
+<p><b>PlugXR internship:</b> built Power BI dashboards and automated repetitive data preparation, contributing to an 18% reduction in support tickets.</p>
+<p><b>Chart-to-Data MSc project:</b> reconstructed tabular data from chart images and checked values against chart axes and units. The same habit applies here: verify the source and definitions before interpreting the trend.</p></section>
+<section class="panel"><h2><span class="symbol" aria-hidden="true"><span class="glyph">insights</span><span class="fallback">✦</span></span> Material Symbols settings</h2><p>Preview the display styles and variable axes. Changes apply to the symbols throughout this page; the text labels remain unchanged.</p>
+<div class="controls"><label>Style<select id="family"><option>Rounded</option><option>Outlined</option><option>Sharp</option></select></label></div>
+<div class="axes"><label>Fill <output id="fill-output" for="fill">0</output><input type="range" id="fill" min="0" max="1" step="1" value="0"></label>
+<label>Weight <output id="wght-output" for="wght">400</output><input type="range" id="wght" min="100" max="700" step="50" value="400"></label>
+<label>Grade <output id="grad-output" for="grad">0</output><input type="range" id="grad" min="-50" max="200" step="5" value="0"></label>
+<label>Optical size <output id="opsz-output" for="opsz">24</output><input type="range" id="opsz" min="20" max="48" step="1" value="24"></label></div>
+<div id="icons-preview"><span class="sample"><span class="symbol" aria-hidden="true"><span class="glyph">analytics</span><span class="fallback">▥</span></span>Analytics</span><span class="sample"><span class="symbol" aria-hidden="true"><span class="glyph">flag</span><span class="fallback">⚑</span></span>Decision</span><span class="sample"><span class="symbol" aria-hidden="true"><span class="glyph">verified</span><span class="fallback">✓</span></span>Verified</span></div>
+<button type="button" id="reset">Reset icon settings</button> <small id="font-status" role="status">Displaying fallback icons while the font loads.</small>
+<p><small><a href="https://developers.google.com/fonts/docs/material_symbols">Google Material Symbols</a> · Apache 2.0. Offline mode uses simple fallback glyphs.</small></p></section>
+</main><script>
+'use strict';
+const CASE = Object.freeze({
+  labels:['23 Nov','30 Nov','7 Dec','14 Dec'],
+  crm:{'Partner referrals':[102,108,44,106],'Paid search':[81,84,86,83],'Organic search':[66,64,65,68]},
+  additions:{'Partner referrals':[0,0,56,0],'Paid search':[0,0,0,0],'Organic search':[0,0,0,0]},
+  audit:{formEvents:121,duplicates:15,invalidIDs:6,alreadyInCrm:44}
+});
+function series(channel,mode){
+ const groups=channel==='All channels'?Object.keys(CASE.crm):[channel];
+ return CASE.labels.map((label,i)=>{
+   const crm=groups.reduce((n,k)=>n+CASE.crm[k][i],0), recovered=groups.reduce((n,k)=>n+CASE.additions[k][i],0);
+   const added=mode==='clean'?recovered:0;
+   return {label,crm,recovered,added,total:crm+added};
+ });
+}
+const el=id=>document.getElementById(id);
+function make(tag,text,className){const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(className)node.className=className;return node;}
+function render(){
+ const channel=el('channel').value, mode=el('mode').value, week=Number(el('week').value), data=series(channel,mode), curr=data[week], prev=data[week-1];
+ const change=prev?100*(curr.total-prev.total)/prev.total:null;
+ el('count').textContent=curr.total;
+ el('selection').textContent=channel+' · Week of '+curr.label;
+ el('delta').textContent=change===null?'—':(change>0?'+':'')+change.toFixed(1)+'%';
+ el('comparison').textContent=prev?'From '+prev.total+' in the prior week':'No prior week in this sample';
+ el('recovered').textContent=curr.recovered;
+ el('eligibility').textContent=mode==='clean'?'Included in reconciled view':'Not counted in this view';
+ el('trend').replaceChildren();el('rows').replaceChildren();
+ const max=Math.max(...series(channel,'clean').map(x=>x.total),1);
+ for(const d of data){
+  const row=make('div',undefined,'chart-row'), track=make('div',undefined,'track');
+  track.setAttribute('aria-hidden','true');
+  const raw=make('span',undefined,'raw'), added=make('span',undefined,'recovery');
+  raw.style.width=(100*d.crm/max)+'%';added.style.width=(100*d.added/max)+'%';
+  track.append(raw,added);row.append(make('span',d.label),track,make('span',d.total));el('trend').append(row);
+  const tr=make('tr');for(const v of [d.label,d.crm,d.added,d.total])tr.append(make('td',v));el('rows').append(tr);
+ }
+}
+for(const id of ['channel','week','mode'])el(id).addEventListener('change',render);
+const axes={fill:0,wght:400,grad:0,opsz:24};
+let fontRequest=0;
+async function applyFamily(){
+ const request=++fontRequest,name='Material Symbols '+el('family').value,html=document.documentElement;
+ html.style.setProperty('--icon',JSON.stringify(name));html.dataset.font='fallback';
+ try{
+  const loaded=await document.fonts.load('400 24px "'+name+'"','analytics');
+  if(request!==fontRequest)return;
+  if(!loaded.length)throw Error('Missing variable font');
+  html.dataset.font='loaded';el('font-status').textContent=el('family').value+' font loaded.';
+ }catch(e){if(request===fontRequest)el('font-status').textContent='Font unavailable. Fallback icons are in use.';}
+}
+function applyAxis(id){const value=el(id).value;document.documentElement.style.setProperty('--'+id,value);el(id+'-output').value=value;}
+el('family').addEventListener('change',applyFamily);
+for(const id of Object.keys(axes))el(id).addEventListener('input',()=>applyAxis(id));
+el('reset').addEventListener('click',()=>{el('family').value='Rounded';for(const [id,value] of Object.entries(axes)){el(id).value=value;applyAxis(id);}applyFamily();});
+render();window.addEventListener('load',applyFamily,{once:true});
+</script></body></html>
