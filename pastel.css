@@ -1,0 +1,51 @@
+/* Revenue Signals portfolio: shared pastel surfaces and readable data marks. */
+:root {
+  color-scheme: light;
+  --bg: #f8f6fc;
+  --panel: #fffdfb;
+  --line: #c9c4d7;
+  --text: #272239;
+  --muted: #514960;
+  --green: #245c50;
+  --amber: #874829;
+  --lavender: #e9e1fa;
+  --mint: #def2e9;
+  --peach: #fbe5d8;
+  --control: #746983;
+}
+body { background:var(--bg); color:var(--text); }
+a { color:#4e367e; text-decoration-thickness:.075em; text-underline-offset:.18em; }
+a:hover { color:#654098; }
+a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible, input:focus-visible {
+  outline:3px solid #6b4590; outline-offset:3px;
+}
+header, .hero { border:1px solid var(--line); border-radius:1.35rem; color:var(--text); }
+.rs-index header {
+  padding:clamp(1.05rem,4vw,2.4rem);
+  background:linear-gradient(125deg,var(--lavender),#f6e8f4 57%,var(--peach));
+}
+.rs-scenario .hero {
+  background:linear-gradient(127deg,var(--mint),#f3f5e8 60%,#f6ebfa);
+}
+.rs-market-pulse .hero {
+  background:linear-gradient(125deg,var(--peach),#f9edf1 53%,var(--lavender));
+}
+.hero p, .hero small, .tag, .eyebrow { color:var(--muted); }
+.card, .panel, .chart { color:var(--text); }
+.card, .panel { background:var(--panel); border-color:var(--line); }
+#findings > :nth-child(3n+1), .rs-scenario .sample { background:var(--lavender); }
+#findings > :nth-child(3n+2), .rs-index .cards > :nth-child(2n), .rs-scenario .decision { background:var(--mint); }
+#findings > :nth-child(3n+3), .rs-index .cards > :nth-child(3), .note { background:var(--peach); }
+.note { border-color:#874829; border-radius:.35rem; }
+.rs-scenario .decision { border-left-color:#245c50; }
+select, button, .rs-index .filters select { background:#fffdfd; color:var(--text); border-color:var(--control); }
+input[type=range] { accent-color:#594183; }
+.track { background:#eeeaf3; }
+.track::before { border-left-color:#6f647c; }
+.bar, .track .raw, .chip.raw {
+  background:#acd9c7; box-shadow:inset 0 0 0 1px #326657;
+}
+.bar.negative, .bar.neg, .track .recovery, .chip.recovery {
+  background:#f4c2a8; box-shadow:inset 0 0 0 1px #874829;
+}
+td, th { border-bottom-color:var(--line); }

@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Revenue Signals | Hara Bhuvan Choula</title>
 <style>
 :root{color-scheme:dark;--bg:#0d1523;--panel:#172436;--line:#344560;--text:#f2f6ff;--muted:#bbcbdf;--green:#73e8c1;--amber:#ffca91}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}main{max-width:1120px;padding:2rem clamp(16px,5vw,56px);margin:auto}header{padding:1.75rem 0 2.25rem;border-bottom:1px solid var(--line);margin-bottom:2rem}h1{font-size:clamp(2.4rem,8vw,5rem);line-height:1.02;letter-spacing:-.06em;margin:.2em 0}h2,h3{line-height:1.2}p{max-width:72ch}small,.muted{color:var(--muted)}.tag{font-weight:750;color:var(--green);font-size:.8rem;letter-spacing:.13em;text-transform:uppercase}a{color:var(--green)}:focus-visible{outline:3px solid var(--amber);outline-offset:3px}.grid,.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:1.15rem}.panel{margin:1rem 0}.card strong{display:block;font-size:clamp(1.25rem,3vw,2rem);line-height:1.3}.filters{display:flex;flex-wrap:wrap;gap:.8rem;margin:1rem 0}.filters label{flex:1;min-width:135px}.filters select{margin-top:4px;width:100%;padding:.55rem;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--text);font:inherit}.bar-row{display:grid;grid-template-columns:5.25rem 1fr minmax(5.5rem,auto);align-items:center;gap:.55rem;margin:.5rem 0;font-size:.81rem}.track{background:#26384d;border-radius:4px;height:.8rem}.bar{height:100%;background:var(--green);border-radius:4px}.bar.negative{background:var(--amber)}details{margin:.5rem 0}summary{cursor:pointer}table{width:100%;border-collapse:collapse;font-size:.85rem}td,th{text-align:left;padding:.3rem;border-bottom:1px solid var(--line)}.mono{font-variant-numeric:tabular-nums}
-</style>
+</style><link rel="stylesheet" href="pastel.css"><meta name="theme-color" content="#f8f6fc"></head><body class="rs-index">
 <main>
 <header><div class="tag">Independent portfolio case study · Sales operations</div><h1>Revenue Signals</h1><p>How much did completed sales bring in after credits, and which data issues deserve a closer look? A reporting and data quality exercise using real online retail transactions.</p><small>Hara Bhuvan Choula · Python, SQL, BI reporting</small><nav aria-label="Portfolio case studies" style="display:flex;flex-wrap:wrap;gap:.45rem 1.15rem;margin-top:1rem"><a href="scenario.html">Explore a December 2026 CRM incident simulation →</a><a href="market-pulse.html">Irish retail benchmark →</a></nav></header>
 <section aria-labelledby="insights"><h2 id="insights">What the data says</h2><div class="grid" id="findings"></div></section>
@@ -48,4 +48,4 @@ function render(){
   }
 }
 for(const id of ['market','start','end'])el(id).addEventListener('change',()=>{if(el('start').value>el('end').value){if(id==='start')el('end').value=el('start').value;else el('start').value=el('end').value}render()});render();
-</script></html>
+</script></body></html>
